@@ -1,0 +1,23 @@
+{
+    "require": 
+    {
+        "predis/predis": "^3.4",
+        "phpmailer/phpmailer": "^7.1"
+    },
+	"autoload": {
+		"psr-4": 
+        {
+			"Core\\": "Core/",
+            "Core\\Facades\\": "Core/Facades/",
+			"App\\": "App/"	,
+            "Service\\":"Service/",
+            "Spark\\":"Spark/",
+            "Spark\\Facades\\":"Spark/Facades"
+            
+        }
+	},
+    "config": 
+    {
+        
+    }
+}
